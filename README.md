@@ -13,6 +13,6 @@ Real client names are changed or removed. Where a case uses a fictional client, 
 | [Content Ops for SUNALISBON](cases/content-ops-sunalisbon.md) | The production system behind a Lisbon food and lifestyle brand | Notion, Slack, Zapier, Claude |
 | [AI builds](cases/ai-builds.md) | Agents, internal tools and apps built with Claude | Claude Code, Vercel, Gmail, Notion |
 
-Reusable Claude skills and agent specs from this work live in [claude-ops-toolkit](https://github.com/nnathalyasantiago-cmd/claude-ops-toolkit).
+Reusable Claude skills and agent specs from this work live in [claude-ops-toolkit](https://github.com/nathalyasantiago/claude-ops-toolkit).
 
 **Work with me:** [nathalya-santiago.vercel.app](https://nathalya-santiago.vercel.app) · [Book an intro call](https://calendly.com/nnathalyasantiago/introcall)
