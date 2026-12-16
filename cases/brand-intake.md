@@ -1,4 +1,4 @@
-# From Backlog to One Front Door
+# Brand Intake
 
 **Client:** in-house brand and design team at a growing company (name withheld)
 **Role:** Brand Program Manager (contract), Aug 2026 to now

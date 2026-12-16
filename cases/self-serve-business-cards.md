@@ -1,6 +1,6 @@
 # Self-Serve for the Repeat Work
 
-**Client:** the same in-house brand team as [From Backlog to One Front Door](brand-intake.md) (name withheld)
+**Client:** the same in-house brand team as [Brand Intake](brand-intake.md) (name withheld)
 **Stack:** Claude artifact, Notion, Slack
 **Deck:** [PDF](../assets/pdf/Self_Serve_for_the_Repeat_Work.pdf)
 
